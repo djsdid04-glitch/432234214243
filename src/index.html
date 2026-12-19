@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<main id="card" data-tauri-drag-region>
+  <section id="player">
+    <img id="cover" alt="">
+    <div class="meta">
+      <div id="title" class="ell">Ничего не играет</div>
+      <div id="artist" class="ell"></div>
+      <div class="bar"><i id="fill"></i></div>
+    </div>
+    <div id="viz"><b></b><b></b><b></b><b></b><b></b></div>
+  </section>
+  <section id="lyrics"><div id="lines"></div></section>
+  <footer>
+    <div id="weather"><span id="temp">—</span><span id="desc" class="ell"></span></div>
+    <div id="clock"></div>
+  </footer>
+
+  <aside id="settings" hidden>
+    <h3>Настройки <button id="close">✕</button></h3>
+    <label>Город <span class="row"><input id="city" type="text"><button id="setcity">OK</button></span></label>
+    <label>Прозрачность <input data-k="opacity" type="range" min="0" max="0.9" step="0.05"></label>
+    <label>Масштаб <input data-k="scale" type="range" min="0.7" max="1.6" step="0.05"></label>
+    <label>Шрифт <input data-k="font" type="text"></label>
+    <label>Тема <select data-k="theme"><option value="dark">Тёмная</option><option value="light">Светлая</option><option value="cover">По обложке</option></select></label>
+    <label>Сдвиг текста, мс <input data-k="offset" type="number" step="50"></label>
+    <label class="chk"><input data-k="lyrics" type="checkbox"> Текст песни</label>
+    <label class="chk"><input data-k="viz" type="checkbox"> Визуализатор</label>
+    <label class="chk"><input data-k="weather" type="checkbox"> Погода</label>
+    <label class="chk"><input data-k="clock" type="checkbox"> Время</label>
+    <label class="chk"><input data-k="onTop" type="checkbox"> Поверх всех окон</label>
+    <label class="chk"><input data-k="autostart" type="checkbox"> Автозапуск с Windows</label>
+    <button id="reset">Сбросить настройки</button>
+  </aside>
+</main>
+<script src="main.js"></script>
+</body></html>

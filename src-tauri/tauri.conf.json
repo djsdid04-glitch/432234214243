@@ -1,0 +1,18 @@
+{
+  "productName": "GlassWidget",
+  "version": "0.1.0",
+  "identifier": "app.glasswidget",
+  "build": { "frontendDist": "../src" },
+  "app": {
+    "withGlobalTauri": true,
+    "security": { "csp": null },
+    "windows": [{
+      "label": "main", "title": "GlassWidget",
+      "width": 380, "height": 230, "minWidth": 280, "minHeight": 150,
+      "x": 40, "y": 40,
+      "decorations": false, "transparent": true, "shadow": true,
+      "resizable": true, "skipTaskbar": true, "alwaysOnTop": false
+    }]
+  },
+  "bundle": { "active": true, "targets": ["nsis"], "icon": ["icons/icon.ico"] }
+}
